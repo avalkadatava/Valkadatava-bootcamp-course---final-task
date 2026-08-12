@@ -1,0 +1,23 @@
+{
+  "name": "valkadatava-bootcamp-course---final-task",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avalkadatava/Valkadatava-bootcamp-course---final-task.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/avalkadatava/Valkadatava-bootcamp-course---final-task/issues"
+  },
+  "homepage": "https://github.com/avalkadatava/Valkadatava-bootcamp-course---final-task#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0"
+  }
+}
