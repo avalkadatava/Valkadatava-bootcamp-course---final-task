@@ -4,7 +4,7 @@ export class HomePage {
   readonly page: Page;
   readonly acceptButton: Locator;
   readonly jobsLink: Locator;
-
+ 
   constructor(page: Page) {
     this.page = page;
     this.acceptButton = page.locator('#onetrust-accept-btn-handler');

@@ -29,8 +29,11 @@ export default defineConfig({
     // baseURL: 'http://localhost:3000',
 
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-    trace: 'on-first-retry',
+    trace: 'on',
     baseURL: 'https://www.ikea.com/',
+  //   launchOptions: {
+  //   slowMo: 1000, // замедлит каждое действие на 1 секунду — временно, для дебага
+  // }
   },
 
   /* Configure projects for major browsers */

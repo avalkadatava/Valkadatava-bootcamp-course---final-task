@@ -21,10 +21,17 @@ export class JobsDetailsPage {
   }
 
   async clickSaveButton() {
+    await this.page.waitForLoadState('networkidle');
     await this.saveButton.click();
   }
 
-  async getSavedJobsCount(): Promise<number> {
+  // async getSavedJobsCount(): Promise<number> {
+  // const text = await this.savedJobsCounter.textContent();
+  // const match = text?.match(/\d+/);
+  // return match ? parseInt(match[0], 10) : 0;
+  // }
+
+  async getSavedJobsCountLocator(): Promise<number> {
   const text = await this.savedJobsCounter.textContent();
   const match = text?.match(/\d+/);
   return match ? parseInt(match[0], 10) : 0;
