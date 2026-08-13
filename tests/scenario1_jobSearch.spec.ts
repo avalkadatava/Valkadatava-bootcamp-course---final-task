@@ -40,8 +40,8 @@ test('Scenario 1: Search for a job', async ({ page }) => {
 
   await test.step('Save job and verify saved counter', async () => {
     await jobsDetailsPage.clickSaveButton();
-    const savedCount = await jobsDetailsPage.getSavedJobsCount();
-    expect(savedCount).toBe(1);
+    //const savedCount = await jobsDetailsPage.getSavedJobsCount();
+    await expect(jobsDetailsPage.savedJobsCounter).toHaveText('(1)');
   });
 
   await test.step('Open Saved jobs and verify title', async () => {
